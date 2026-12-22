@@ -1,114 +1,109 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-</head>
-<body class="p-4 md:p-8">
-<div class="max-w-4xl mx-auto space-y-12">
-  <header class="text-center space-y-4 fade-in" style="--delay: 0.2s;">
-    <h3 class="text-xl md:text-2xl font-semibold text-gray-300 float-text" align="center">It's Half code and half chaos.</h3>
-    <p class="text-lg md:text-xl text-gray-400" align="center">Crafting on the web, scaling the cloud, and thriving in the unknown. 🌙👩‍💻☁️</p>
-  </header>
-  
-  <div class="h-1 bg-gray-700 w-full rounded-full line-divider slide-in-up" style="--delay: 0.4s;"></div>
+<div align="center">
 
+<img src="header.svg" alt="nikitha — half code, half chaos. A code journal by Nikitha S Nair." width="100%">
 
-  <section class="card p-6 md:p-8 rounded-xl space-y-6 slide-in-up" style="--delay: 0.6s;">
-    <h2 class="text-3xl font-bold">About Me</h2>
-    <div class="space-y-4 text-lg">
-      <p>🔭 I'm currently working on building projects that are out of this world.</p>
-      <p>🌌 I'm always learning new technologies and exploring the digital frontier.</p>
-      <p>💬 You can reach out to me via email at <a href="mailto:nikithasanthoshnair@gmail.com" class="text-indigo-400 hover:text-indigo-300 transition">nikithasanthoshnair@gmail.com</a></p>
-      <p>✍ You can find my resume <a href="https://drive.google.com/file/d/1_s5sx7HmfF5Rq2Hap1cwrwXwHellFOeY/view?usp=drive_link" class="text-indigo-400 hover:text-indigo-300 transition" target="_blank">here↗</a></p>
-    </div>
-  </section>
-  
-  <div class="h-1 bg-gray-700 w-full rounded-full line-divider slide-in-up" style="--delay: 0.8s;"></div>
+*Crafting on the web, scaling the cloud, and thriving in the unknown.* 🌙👩‍💻☁️
 
-  
-  <section class="card p-6 md:p-8 rounded-xl space-y-6 slide-in-up" style="--delay: 1s;">
-    <h2 class="text-3xl font-bold">My Skills</h2>
-    <p class="text-center">
-      <img src="https://skillicons.dev/icons?i=python,java,html,react,css,js,vscode,tailwindcss,github,git,bash,npm,bun,netlify,notion,vite,postman,figma,java" alt="Skills" class="mx-auto" />
-      <br>
-      <p class="text-lg text-gray-400">🚀 More skills are on the way...</p>
-    </p>
-  </section>
+<img src="https://img.shields.io/badge/crafting-on_the_web-F0478C?style=flat-square&labelColor=1E1E1E" alt="crafting on the web"> <img src="https://img.shields.io/badge/scaling-the_cloud-2F5D45?style=flat-square&labelColor=1E1E1E" alt="scaling the cloud"> <img src="https://img.shields.io/badge/thriving_in-the_unknown-EDB7C3?style=flat-square&labelColor=1E1E1E" alt="thriving in the unknown">
 
-  <div class="h-1 bg-gray-700 w-full rounded-full line-divider slide-in-up" style="--delay: 1.2s;"></div>
+<br><br>
 
-  
-  <section class="card p-6 md:p-8 rounded-xl space-y-6 slide-in-up" style="--delay: 1.4s;">
-    <h2 class="text-3xl font-bold">Project Glimpse</h2>
-    
-  <div class="space-y-4">
-      <h4 class="text-2xl font-semibold">1. 🪐 First Project: Pokemon Team Builder</h4>
-      <p class="text-lg text-gray-400">A Pokémon team builder application.</p>
-      <ul class="list-disc list-inside space-y-2">
-        <li><strong>Technologies used:</strong> <span class="bg-gray-700 px-2 py-1 rounded text-sm">Typescript</span>, <span class="bg-gray-700 px-2 py-1 rounded text-sm">HTML</span>, <span class="bg-gray-700 px-2 py-1 rounded text-sm">CSS</span>, <span class="bg-gray-700 px-2 py-1 rounded text-sm">JavaScript</span></li>
-        <li><a href="https://pokemon-trn3.vercel.app/" class="text-indigo-400 hover:text-indigo-300 transition project-link" target="_blank"><strong>View Live Demo ↗</strong></a></li>
-        <li><a href="https://github.com/NikithaSNair/Pokemon" class="text-indigo-400 hover:text-indigo-300 transition project-link" target="_blank"><strong>Project Repository</strong></a></li>
-      </ul>
-    </div>
-    
-   <div class="space-y-4">
-      <h4 class="text-2xl font-semibold">2. 🌌 Second Project: Peek-A-Git</h4>
-      <p class="text-lg text-gray-400">An application that displays the account details of a GitHub user.</p>
-      <ul class="list-disc list-inside space-y-2">
-        <li><strong>Technologies used:</strong> <span class="bg-gray-700 px-2 py-1 rounded text-sm">API</span>, <span class="bg-gray-700 px-2 py-1 rounded text-sm">React</span>, <span class="bg-gray-700 px-2 py-1 rounded text-sm">Typescript</span>, <span class="bg-gray-700 px-2 py-1 rounded text-sm">Vite</span></li>
-        <li><a href="https://api-task-kappa.vercel.app/" class="text-indigo-400 hover:text-indigo-300 transition project-link" target="_blank"><strong>View Live Demo ↗</strong></a></li>
-        <li><a href="https://github.com/NikithaSNair/API-task" class="text-indigo-400 hover:text-indigo-300 transition project-link" target="_blank"><strong>Project Repository</strong></a></li>
-      </ul>
-    </div>
-  </section>
+<a href="#about"><img src="nav-about.svg" alt="About" width="19%"></a><a href="#skills"><img src="nav-skills.svg" alt="Skills" width="19%"></a><a href="#projects"><img src="nav-projects.svg" alt="Projects" width="19%"></a><a href="#stats"><img src="nav-stats.svg" alt="Stats" width="19%"></a><a href="#connect"><img src="nav-connect.svg" alt="Connect" width="19%"></a>
 
-  <div class="h-1 bg-gray-700 w-full rounded-full line-divider slide-in-up" style="--delay: 1.6s;"></div>
-
-
-  <div align="center" class="slide-in-up" style="--delay: 1.8s;">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NikithaSNair/NikithaSNair/output/github-snake-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NikithaSNair/NikithaSNair/output/github-snake.svg" />
-      <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/NikithaSNair/NikithaSNair/output/github-snake.svg" class="mx-auto"/>
-    </picture>
-  </div>
-
-  <div class="h-1 bg-gray-700 w-full rounded-full line-divider slide-in-up" style="--delay: 2s;"></div>
-
-  <section class="card p-6 md:p-8 rounded-xl space-y-6 slide-in-up" style="--delay: 2.2s;">
-    <h2 class="text-3xl font-bold text-center">GitHub Galaxy Stats</h2>
-    <div class="flex flex-col md:flex-row items-center justify-center space-y-6 md:space-y-0 md:space-x-8">
-      <div class="space-y-4 text-center">
-        <img src="https://github-readme-stats.vercel.app/api?username=NikithaSNair&theme=midnight-purple&show_icons=true&count_private=true&include_all_commits=false" alt="Nikitha S Nair's GitHub stats" class="w-full h-auto rounded-lg"/>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=NikithaSNair&theme=midnight-purple&hide_border=false" alt="GitHub Streaks" class="w-full h-auto rounded-lg"/>
-      </div>
-      <div>
-        <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=NikithaSNair&theme=midnight-purple&hide_border=false&no-bg=true&no-frame=true&langs_count=10" alt="Nikitha S Nair's Top Languages" class="w-full h-auto rounded-lg"/>
-      </div>
-    </div>
-    
-  <div align="center" class="w-full">
-      <img width="868px" src="https://github-readme-activity-graph.vercel.app/graph?username=NikithaSNair&theme=react-dark" alt="Nikitha S Nair"/>
-    </div>
-  </section>
-
-  <div class="h-1 bg-gray-700 w-full rounded-full line-divider slide-in-up" style="--delay: 2.4s;"></div>
-
-  
-  <section class="card p-6 md:p-8 rounded-xl space-y-6 slide-in-up" style="--delay: 2.6s;">
-    <h2 class="text-3xl font-bold text-center" align="center">Connect with me</h2>
-    <p class="flex justify-center space-x-4" align="center">
-      <a href="https://www.linkedin.com/in/nikitha-s-nair-b111882b6" target="_blank" class="transition transform hover:scale-110">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
-      </a>
-      <a href="https://www.instagram.com/nikitha_santhoshh?igsh=MWQ2MDhwM28zeWxweQ==" target="_blank" class="transition transform hover:scale-110">
-        <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge" />
-      </a>
-    </p>
-  </section>
-
-  <div class="h-1 bg-gray-700 w-full rounded-full line-divider slide-in-up" style="--delay: 2.8s;"></div>
 </div>
-</body>
-</html>
+
+<br>
+
+<a id="about"></a>
+<img src="sec-about.svg" alt="About me" width="100%">
+
+- 🔭 **Now building:** Kaaval AI, still in progress.
+- 🛡️ **Latest:** NoPhish AI, so nobody takes the bait.
+- 🌌 **Always learning:** new technologies, one corner of the digital frontier at a time.
+- 💬 **Say hi:** [nikithasanthoshnair@gmail.com](mailto:nikithasanthoshnair@gmail.com)
+- ✍️ **Résumé:** [read it here ↗](https://drive.google.com/file/d/1_s5sx7HmfF5Rq2Hap1cwrwXwHellFOeY/view?usp=drive_link)
+
+<br>
+
+<a id="skills"></a>
+<img src="sec-skills.svg" alt="Skills" width="100%">
+
+<div align="center">
+
+<img src="tag-languages.svg" alt="Languages" height="38">
+
+<img src="https://skillicons.dev/icons?i=python,java,js,r,bash&theme=light" alt="Languages: Python, Java, JavaScript, R, Bash">
+
+<img src="tag-frontend.svg" alt="Frontend" height="38">
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwindcss,vite&theme=light" alt="Frontend: HTML, CSS, React, Next.js, Tailwind CSS, Vite">
+
+<img src="tag-backend.svg" alt="Backend and infra" height="38">
+
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,docker&theme=light" alt="Backend and infra: Node.js, FastAPI, PostgreSQL, Docker">
+
+<img src="tag-tools.svg" alt="Tools" height="38">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,bun,netlify,notion,postman,figma&theme=light" alt="Tools: Git, GitHub, VS Code, npm, Bun, Netlify, Notion, Postman, Figma">
+
+<sub>🚀 More skills are on the way…</sub>
+
+</div>
+
+<br>
+
+<a id="projects"></a>
+<img src="sec-projects.svg" alt="Projects" width="100%">
+
+<div align="center">
+
+<img src="card-nophish.svg" alt="Project: NoPhish AI. Don’t take the bait." width="100%">
+
+<!--
+  To add links under a card: copy a line below, put your URL in it, and paste it outside this comment.
+  <a href="YOUR_DEMO_URL"><img src="https://img.shields.io/badge/LIVE_DEMO-OPEN_%E2%86%97-F0478C?style=for-the-badge&labelColor=1E1E1E" alt="Live demo"></a> <a href="YOUR_REPO_URL"><img src="https://img.shields.io/badge/REPOSITORY-ON_GITHUB-2F5D45?style=for-the-badge&logo=github&logoColor=white&labelColor=1E1E1E" alt="Repository"></a>
+-->
+
+<br>
+
+<img src="card-kaaval.svg" alt="Project: Kaaval AI. Currently in progress." width="100%">
+
+</div>
+
+<br>
+
+<a id="stats"></a>
+<img src="sec-stats.svg" alt="GitHub stats" width="100%">
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NikithaSNair/NikithaSNair/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NikithaSNair/NikithaSNair/output/github-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/NikithaSNair/NikithaSNair/output/github-snake.svg" width="100%" />
+</picture>
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=NikithaSNair&show_icons=true&count_private=true&include_all_commits=false&bg_color=F3EBDD&title_color=F0478C&text_color=1E1E1E&icon_color=2F5D45&border_color=1E1E1E&border_radius=14" alt="Nikitha S Nair's GitHub stats" width="49%"> <img src="https://streak-stats.demolab.com/?user=NikithaSNair&background=F3EBDD&border=1E1E1E&stroke=1E1E1E&ring=F0478C&fire=F0478C&currStreakNum=1E1E1E&sideNums=1E1E1E&currStreakLabel=2F5D45&sideLabels=2F5D45&dates=6B6558&border_radius=14" alt="GitHub streaks" width="49%">
+
+<img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=NikithaSNair&layout=compact&langs_count=10&bg_color=F3EBDD&title_color=F0478C&text_color=1E1E1E&border_color=1E1E1E&border_radius=14" alt="Nikitha S Nair's top languages" height="170">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NikithaSNair&bg_color=F3EBDD&color=F0478C&line=2F5D45&point=1E1E1E&area=true&area_color=EDB7C3&hide_border=false&radius=14" alt="Nikitha S Nair's contribution activity graph" width="100%">
+
+</div>
+
+<br>
+
+<a id="connect"></a>
+<img src="sec-connect.svg" alt="Connect with me" width="100%">
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nikitha-s-nair-b111882b6"><img src="https://img.shields.io/badge/LinkedIn-SAY_HI-F0478C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1E1E1E" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/nikitha_santhoshh"><img src="https://img.shields.io/badge/Instagram-FOLLOW-2F5D45?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1E1E1E" alt="Instagram"></a>
+  <a href="mailto:nikithasanthoshnair@gmail.com"><img src="https://img.shields.io/badge/Email-WRITE_TO_ME-EDB7C3?style=for-the-badge&logo=gmail&logoColor=1E1E1E&labelColor=1E1E1E" alt="Email"></a>
+</p>
+
+<br>
+
+<img src="footer.svg" alt="See you in the next commit." width="100%">
